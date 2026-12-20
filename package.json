@@ -1,0 +1,48 @@
+{
+  "name": "asterix-surveillance",
+  "version": "0.1.1",
+  "description": "Zero-dependency ASTERIX CAT021 (ADS-B) and CAT048 (monoradar) surveillance data block parser and encoder for Node.js",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "index.d.ts",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "asterix",
+    "eurocontrol",
+    "cat021",
+    "cat048",
+    "ads-b",
+    "radar",
+    "surveillance",
+    "atc",
+    "aviation"
+  ],
+  "author": "Zoro",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zoroabc2601-pixel/asterix-surveillance.git"
+  },
+  "homepage": "https://github.com/zoroabc2601-pixel/asterix-surveillance#readme",
+  "bugs": {
+    "url": "https://github.com/zoroabc2601-pixel/asterix-surveillance/issues"
+  }
+}
